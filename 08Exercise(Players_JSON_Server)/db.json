@@ -1,25 +1,13 @@
 {
   "players": [
     {
-      "id": 1
-    },
-    {
       "id": 3,
-      "name": "Miren",
-      "password": "miren123",
-      "age": 12,
-      "city": "Gernika",
-      "points": 1000,
+      "name": "a",
+      "password": "undefined",
+      "age": 13,
+      "city": "undefinedaa",
+      "points": 12,
       "typePlayer": "normal"
-    },
-    {
-      "id": 5,
-      "name": "Igorre",
-      "password": "igor123",
-      "age": 19,
-      "city": "Bilbao",
-      "points": 1,
-      "typePlayer": "admin"
     },
     {
       "id": 6,
@@ -38,9 +26,6 @@
       "city": "11111",
       "points": 11,
       "typePlayer": "normal"
-    },
-    {
-      "id": 15
     },
     {
       "id": 16,
@@ -70,12 +55,12 @@
       "typePlayer": "normal"
     },
     {
-      "id": -1,
-      "name": "Peter",
-      "password": "alalma",
-      "age": "999",
-      "city": "Manhatan",
-      "points": "67",
+      "id": 21,
+      "name": "Alexa",
+      "password": "1234",
+      "age": 99,
+      "city": "Bilbo",
+      "points": 4,
       "typePlayer": "normal"
     }
   ]

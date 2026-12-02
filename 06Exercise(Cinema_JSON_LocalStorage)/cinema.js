@@ -60,7 +60,8 @@ document.addEventListener("DOMContentLoaded", () => {
         total.value = price.value * (selectedTickets.value || 0);
     });
 
-    buyButton.addEventListener("click", () => {
+    buyButton.addEventListener("click", (e) => {
+        e.preventDefault();
         if (selectedFilmIndex === null) {
             alert("Please select a movie first.");
             return;
@@ -81,6 +82,8 @@ document.addEventListener("DOMContentLoaded", () => {
             localStorage.setItem("cines", JSON.stringify(cinema));
             alert("Purchase completed successfully!");
             showDetails(selectedFilmIndex);
+            selectedTickets.value = "";
+            total.value = 0;
         }
     });
 });

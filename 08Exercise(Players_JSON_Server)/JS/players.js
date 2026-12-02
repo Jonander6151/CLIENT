@@ -68,26 +68,30 @@ async function changePlayer(id) {
     inputAge.value = `${playerData.age}`;
     inputCity.value = `${playerData.city}`;
     inputPoints.value = `${playerData.points}`;
+    inputType.value = `${playerData.typePlayer}`;
     btnSave.textContent = "Editing";
 }
 
 formulary.addEventListener("submit", async (e) => {
     e.preventDefault();
     const playersData = {
-        "id": globalId,
         "name": inputName.value,
         "password": inputPassWord.value,
-        "age": inputAge.value,
+        "age": parseInt(inputAge.value),
         "city": inputCity.value,
-        "points": inputPoints.value,
+        "points": parseInt(inputPoints.value),
         "typePlayer": inputType.value
     }
     console.log(playersData);
+    console.log("Valor de globalId al enviar:", globalId)
     if (globalId != -1) {
         await fetch(`${API_URL}/${globalId}`, {
             method: 'PUT',
+            headers: {
+                'Content-Type': 'application/json'
+            },
             body: JSON.stringify({
-                id: playersData.id,
+                id: globalId,
                 name: playersData.name,
                 password: playersData.password,
                 age: parseInt(playersData.age),
@@ -97,6 +101,7 @@ formulary.addEventListener("submit", async (e) => {
             })
         });
         globalId = -1;
+        btnSave.textContent = "Save";
     } else {
         await fetch(`${API_URL}`, {
             method: 'POST',
@@ -104,9 +109,10 @@ formulary.addEventListener("submit", async (e) => {
                 'Content-Type': 'application/json',
                 'Accept': 'application/json'
             },
-            body: JSON.stringify(players)
+            body: JSON.stringify(playersData)
         });
     }
+    formulary.reset();
+    getPlayers();
 })
 // npx json-server@0.17.4 --watch db.json
-
