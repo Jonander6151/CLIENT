@@ -1,0 +1,35 @@
+<div class="contenedor-principal">
+    <div class="panel-controles">
+    <button>
+     ☀️ Light theme   🌙 Dark theme
+    </button>
+    <button (click)="increaseSize()">A+</button>
+    <button (click)="decreaseSize()">A-</button>
+    <button (click)="changeDataDisplay()"> 
+     Hide Info  Show Info
+    </button>
+    <button >+ Add Tag</button>
+    <button >- Remove Last tag</button>
+    <select >
+    <option value="">-- Choose an image --</option>
+      </select>
+      <button >Clear images</button>
+  </div>
+  <div class="tarjeta">
+    <h2> title</h2>
+@if(showData){
+     <p [style.font-size.px]="size">
+        Junior data analyst with a statistics degree and a six-month internship building weekly sales dashboards in Power BI. Skilled in SQL, data cleaning, and turning raw numbers into clear weekly reports for operations teams."
+     </p>
+}
+
+   <div class="lista-etiquetas">
+        <span class="badge">item</span>
+        <small>No tags. Add new tag</small>
+    </div>
+   <div class="galeria">
+         <img alt="Selected image" class="miniatura" />
+      <p class="texto-vacio">No image.</p>
+   </div>
+  </div>
+</div>

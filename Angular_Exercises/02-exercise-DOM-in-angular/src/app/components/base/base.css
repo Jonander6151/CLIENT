@@ -1,0 +1,109 @@
+.contenedor-principal {
+  font-family: Arial, sans-serif;
+  max-width: 500px;
+  margin: 2rem auto;
+}
+
+.panel-controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f4f4f4;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #e2e2e2;
+}
+
+/* Estilos base de la tarjeta (Modo Claro) */
+.tarjeta {
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background-color: #ffffff;
+  color: #222222;
+  transition: all 0.3s ease;
+}
+
+/* Clase dinámica que se aplica cuando esModoOscuro es true */
+.tarjeta.modo-oscuro {
+  background-color: #1e1e2e;
+  color: #f8f8f2;
+  border-color: #44475a;
+}
+
+.lista-etiquetas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.badge {
+  background-color: #007bff;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+}
+
+.controles {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+select, button {
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button {
+  background-color: #f8d7da;
+  border-color: #f5c2c7;
+  color: #842029;
+}
+
+/* Flexbox para colocar las imágenes en fila y que salten de línea si no caben */
+.galeria {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 15px;
+  min-height: 70px;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  border: 1px dashed #ccc;
+  align-items: center;
+}
+
+/* Tamaño controlado para que no sean muy grandes */
+.miniatura {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  transition: transform 0.2s;
+}
+
+.miniatura:hover {
+  transform: scale(1.15);
+}
+
+.texto-vacio {
+  color: white;
+  font-size: 0.9rem;
+  margin: 0;
+}

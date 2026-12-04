@@ -23,14 +23,19 @@
       </div>
 
       <!-- ATTEMPTS -->
-      <div class="lives">
-
-      </div>
+      <table class="lives">
+        @for(item of failsAttempts; track index){
+            <tr><td [style.background-color]="item"> </td></tr>
+        }
+      </table>
       <!-- MESSAGE -->
-      <div id="text">
+      <div id="text">{{outMessage}}
       </div>
+      @if(tryagain){
+        <button (click)="again()">TRY AGAIN</button>
+      }
     </div>
   </section>
-  }
+}
   </div>
       
